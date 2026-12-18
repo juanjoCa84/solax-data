@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-18T09:05:01.112Z",
-  "fechaLocal": "18/12/2026, 10:05:01",
+  "timestamp": "2026-12-18T09:10:01.473Z",
+  "fechaLocal": "18/12/2026, 10:10:01",
   "inverter": {
     "code": 10000,
     "result": [
@@ -17,12 +17,12 @@
         "totalExportEnergyM2": 0,
         "totalACInput": null,
         "dailyACInput": null,
-        "dataTime": "2026-12-18T09:01:40.000+00:00",
-        "plantLocalTime": "2026-12-18 10:01:40",
+        "dataTime": "2026-12-18T09:06:40.000+00:00",
+        "plantLocalTime": "2026-12-18 10:06:40",
         "deviceSn": "HL1060L1303211",
         "registerNo": "SNRCB7UQBU",
         "acCurrent1": 0,
-        "acVoltage1": 240.4,
+        "acVoltage1": 242.2,
         "acCurrent2": null,
         "acCurrent3": null,
         "acVoltage2": null,
@@ -38,10 +38,10 @@
         "dailyYield": 0,
         "totalYield": 9664.8,
         "mpptMap": {
-          "MPPT2Voltage": 321.8,
+          "MPPT2Voltage": 341.6,
           "MPPT1Current": 0,
           "MPPT2Current": 0,
-          "MPPT1Voltage": 151.3,
+          "MPPT1Voltage": 164.1,
           "MPPT1Power": 0,
           "MPPT2Power": 0
         },
@@ -64,28 +64,28 @@
         "totalReactivePower": null,
         "totalActivePower": null,
         "MPPTTotalInputPower": 0,
-        "acFrequency1": 49.94,
+        "acFrequency1": 49.97,
         "acFrequency2": null,
         "acFrequency3": null,
-        "gridPower": 0
+        "gridPower": 50
       }
     ],
-    "traceId": "15dcd980-4e62-491e-81eb-ec6b63757bd6.1797584702223"
+    "traceId": "5abd8e4b-72ec-4719-9981-4e6f7193cb1c.1797585002374"
   },
   "battery": {
     "code": 10000,
     "result": [
       {
-        "dataTime": "2026-12-18T09:01:40.000+00:00",
-        "plantLocalTime": "2026-12-18 10:01:40",
+        "dataTime": "2026-12-18T09:06:40.000+00:00",
+        "plantLocalTime": "2026-12-18 10:06:40",
         "deviceSn": "20H380E1110222",
         "registerNo": "SNRCB7UQBU",
         "deviceStatus": null,
-        "batterySOC": 59,
+        "batterySOC": 58,
         "batterySOH": 96,
-        "chargeDischargePower": 0,
+        "chargeDischargePower": -50,
         "batteryVoltage": 52.7,
-        "batteryCurrent": 0,
+        "batteryCurrent": -0.9,
         "batteryTemperature": 18,
         "batteryCycleTimes": 443,
         "totalDeviceDischarge": 1715.9,
@@ -93,6 +93,6 @@
         "batteryRemainings": 3.1
       }
     ],
-    "traceId": "25cbe11c-9146-48ad-90b3-91842efb820c.1797584702354"
+    "traceId": "a2cf1594-3ef7-4749-a592-8d0f0c73fc39.1797585002694"
   }
 }

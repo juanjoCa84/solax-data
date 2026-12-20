@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-20T02:20:01.463Z",
-  "fechaLocal": "20/12/2026, 3:20:01",
+  "timestamp": "2026-12-20T02:25:01.742Z",
+  "fechaLocal": "20/12/2026, 3:25:01",
   "inverter": {
     "code": 10000,
     "result": [
@@ -17,17 +17,17 @@
         "totalExportEnergyM2": 0,
         "totalACInput": null,
         "dailyACInput": null,
-        "dataTime": "2026-12-20T02:16:40.000+00:00",
-        "plantLocalTime": "2026-12-20 03:16:40",
+        "dataTime": "2026-12-20T02:21:40.000+00:00",
+        "plantLocalTime": "2026-12-20 03:21:40",
         "deviceSn": "HL1060L1303211",
         "registerNo": "SNRCB7UQBU",
-        "acCurrent1": 0,
-        "acVoltage1": 242.5,
+        "acCurrent1": -2,
+        "acVoltage1": 242.3,
         "acCurrent2": null,
         "acCurrent3": null,
         "acVoltage2": null,
         "acVoltage3": null,
-        "acPower1": 0,
+        "acPower1": -486,
         "acPower2": null,
         "acPower3": null,
         "gridFrequency": null,
@@ -64,28 +64,28 @@
         "totalReactivePower": null,
         "totalActivePower": null,
         "MPPTTotalInputPower": 0,
-        "acFrequency1": 50.01,
+        "acFrequency1": 50,
         "acFrequency2": null,
         "acFrequency3": null,
-        "gridPower": -353
+        "gridPower": -989
       }
     ],
-    "traceId": "41f2448a-b6d3-4204-95e7-7124507d21c5.1797733201997"
+    "traceId": "86391a3a-c7c2-4a10-a01b-e1d2dd1652f2.1797733502319"
   },
   "battery": {
     "code": 10000,
     "result": [
       {
-        "dataTime": "2026-12-20T02:16:40.000+00:00",
-        "plantLocalTime": "2026-12-20 03:16:40",
+        "dataTime": "2026-12-20T02:21:40.000+00:00",
+        "plantLocalTime": "2026-12-20 03:21:40",
         "deviceSn": "20H380E1110222",
         "registerNo": "SNRCB7UQBU",
         "deviceStatus": null,
-        "batterySOC": 9,
+        "batterySOC": 8,
         "batterySOH": 96,
-        "chargeDischargePower": 0,
-        "batteryVoltage": 51.2,
-        "batteryCurrent": 0,
+        "chargeDischargePower": 486,
+        "batteryVoltage": 51.5,
+        "batteryCurrent": 9.4,
         "batteryTemperature": 17,
         "batteryCycleTimes": 445,
         "totalDeviceDischarge": 1723,
@@ -93,6 +93,6 @@
         "batteryRemainings": 0.4
       }
     ],
-    "traceId": "df7c37ed-160d-4d03-814b-23038fa4c700.1797733202175"
+    "traceId": "ee359a87-cb59-4797-9569-0837eddaec8f.1797733502453"
   }
 }

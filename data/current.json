@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-21T07:20:02.668Z",
-  "fechaLocal": "21/12/2026, 8:20:02",
+  "timestamp": "2026-12-21T07:25:02.607Z",
+  "fechaLocal": "21/12/2026, 8:25:02",
   "inverter": {
     "code": 10000,
     "result": [
@@ -17,12 +17,12 @@
         "totalExportEnergyM2": 0,
         "totalACInput": null,
         "dailyACInput": null,
-        "dataTime": "2026-12-21T07:16:39.000+00:00",
-        "plantLocalTime": "2026-12-21 08:16:39",
+        "dataTime": "2026-12-21T07:21:39.000+00:00",
+        "plantLocalTime": "2026-12-21 08:21:39",
         "deviceSn": "HL1060L1303211",
         "registerNo": "SNRCB7UQBU",
         "acCurrent1": 0,
-        "acVoltage1": 238.8,
+        "acVoltage1": 238.4,
         "acCurrent2": null,
         "acCurrent3": null,
         "acVoltage2": null,
@@ -38,10 +38,10 @@
         "dailyYield": 0,
         "totalYield": 9683,
         "mpptMap": {
-          "MPPT2Voltage": 316.7,
+          "MPPT2Voltage": 314.8,
           "MPPT1Current": 0,
           "MPPT2Current": 0,
-          "MPPT1Voltage": 0,
+          "MPPT1Voltage": 106,
           "MPPT1Power": 0,
           "MPPT2Power": 0
         },
@@ -64,20 +64,20 @@
         "totalReactivePower": null,
         "totalActivePower": null,
         "MPPTTotalInputPower": 0,
-        "acFrequency1": 50,
+        "acFrequency1": 50.01,
         "acFrequency2": null,
         "acFrequency3": null,
-        "gridPower": -116
+        "gridPower": -110
       }
     ],
-    "traceId": "e0c95619-838d-4dc8-8d3e-66c40033a90d.1797837603491"
+    "traceId": "c087b11a-23b4-4663-8b6e-404be55fc628.1797837903481"
   },
   "battery": {
     "code": 10000,
     "result": [
       {
-        "dataTime": "2026-12-21T07:16:39.000+00:00",
-        "plantLocalTime": "2026-12-21 08:16:39",
+        "dataTime": "2026-12-21T07:21:39.000+00:00",
+        "plantLocalTime": "2026-12-21 08:21:39",
         "deviceSn": "20H380E1110222",
         "registerNo": "SNRCB7UQBU",
         "deviceStatus": null,
@@ -93,6 +93,6 @@
         "batteryRemainings": 3.9
       }
     ],
-    "traceId": "21578c18-d846-4360-9fbc-d56caf23e2c7.1797837603634"
+    "traceId": "acb0a996-1932-4b66-893d-944a7f61dec0.1797837903633"
   }
 }

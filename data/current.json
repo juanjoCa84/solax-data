@@ -1,13 +1,13 @@
 {
-  "timestamp": "2026-12-31T22:00:01.777Z",
-  "fechaLocal": "31/12/2026, 23:00:01",
+  "timestamp": "2026-12-31T22:05:01.730Z",
+  "fechaLocal": "31/12/2026, 23:05:01",
   "inverter": {
     "code": 10000,
     "result": [
       {
         "deviceStatus": 102,
-        "todayImportEnergy": 23.2,
-        "totalImportEnergy": 9215,
+        "todayImportEnergy": 23.3,
+        "totalImportEnergy": 9215.1,
         "todayExportEnergy": 0.9,
         "totalExportEnergy": 5175.7,
         "gridPowerM2": 0,
@@ -17,12 +17,12 @@
         "totalExportEnergyM2": 0,
         "totalACInput": null,
         "dailyACInput": null,
-        "dataTime": "2026-12-31T21:56:39.000+00:00",
-        "plantLocalTime": "2026-12-31 22:56:39",
+        "dataTime": "2026-12-31T22:01:40.000+00:00",
+        "plantLocalTime": "2026-12-31 23:01:40",
         "deviceSn": "HL1060L1303211",
         "registerNo": "SNRCB7UQBU",
         "acCurrent1": 0,
-        "acVoltage1": 241.8,
+        "acVoltage1": 241.5,
         "acCurrent2": null,
         "acCurrent3": null,
         "acVoltage2": null,
@@ -64,24 +64,24 @@
         "totalReactivePower": null,
         "totalActivePower": null,
         "MPPTTotalInputPower": 0,
-        "acFrequency1": 50,
+        "acFrequency1": 49.98,
         "acFrequency2": null,
         "acFrequency3": null,
-        "gridPower": 0
+        "gridPower": -121
       }
     ],
-    "traceId": "9d9b8815-7c87-44f0-8a1c-9d70ee216320.1798754403130"
+    "traceId": "a5a3637f-54d5-43f0-a52a-18097bc586d3.1798754703080"
   },
   "battery": {
     "code": 10000,
     "result": [
       {
-        "dataTime": "2026-12-31T21:56:39.000+00:00",
-        "plantLocalTime": "2026-12-31 22:56:39",
+        "dataTime": "2026-12-31T22:01:40.000+00:00",
+        "plantLocalTime": "2026-12-31 23:01:40",
         "deviceSn": "20H380E1110222",
         "registerNo": "SNRCB7UQBU",
         "deviceStatus": null,
-        "batterySOC": 8,
+        "batterySOC": 7,
         "batterySOH": 96,
         "chargeDischargePower": 0,
         "batteryVoltage": 51.1,
@@ -93,6 +93,6 @@
         "batteryRemainings": 0.4
       }
     ],
-    "traceId": "78fc5441-bafa-4c78-a56a-bc71243908f9.1798754403260"
+    "traceId": "f27150c0-9e3c-44b9-aa60-cb592b4a5e80.1798754703218"
   }
 }

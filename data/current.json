@@ -1,6 +1,6 @@
 {
-  "timestamp": "2027-01-01T11:00:01.431Z",
-  "fechaLocal": "1/1/2027, 12:00:01",
+  "timestamp": "2027-01-01T11:05:01.232Z",
+  "fechaLocal": "1/1/2027, 12:05:01",
   "inverter": {
     "code": 10000,
     "result": [
@@ -17,33 +17,33 @@
         "totalExportEnergyM2": 0,
         "totalACInput": null,
         "dailyACInput": null,
-        "dataTime": "2027-01-01T10:56:39.000+00:00",
-        "plantLocalTime": "2027-01-01 11:56:39",
+        "dataTime": "2027-01-01T11:01:39.000+00:00",
+        "plantLocalTime": "2027-01-01 12:01:39",
         "deviceSn": "HL1060L1303211",
         "registerNo": "SNRCB7UQBU",
         "acCurrent1": 16.8,
-        "acVoltage1": 241,
+        "acVoltage1": 241.9,
         "acCurrent2": null,
         "acCurrent3": null,
         "acVoltage2": null,
         "acVoltage3": null,
-        "acPower1": 4054,
+        "acPower1": 4082,
         "acPower2": null,
         "acPower3": null,
         "gridFrequency": null,
         "totalPowerFactor": 0.97,
-        "inverterTemperature": 34,
-        "dailyACOutput": 4.6,
-        "totalACOutput": 9635,
-        "dailyYield": 5.2,
-        "totalYield": 9821.4,
+        "inverterTemperature": 35,
+        "dailyACOutput": 5,
+        "totalACOutput": 9635.4,
+        "dailyYield": 5.3,
+        "totalYield": 9821.5,
         "mpptMap": {
-          "MPPT2Voltage": 343.6,
+          "MPPT2Voltage": 340,
           "MPPT1Current": 1.6,
-          "MPPT2Current": 4.2,
-          "MPPT1Voltage": 187.1,
-          "MPPT1Power": 311,
-          "MPPT2Power": 1458
+          "MPPT2Current": 2.9,
+          "MPPT1Voltage": 174.8,
+          "MPPT1Power": 283,
+          "MPPT2Power": 1012
         },
         "pvMap": {},
         "EPSL1Voltage": null,
@@ -63,36 +63,36 @@
         "l1l3Voltage": null,
         "totalReactivePower": null,
         "totalActivePower": null,
-        "MPPTTotalInputPower": 1769,
-        "acFrequency1": 49.97,
+        "MPPTTotalInputPower": 1295,
+        "acFrequency1": 49.99,
         "acFrequency2": null,
         "acFrequency3": null,
         "gridPower": 0
       }
     ],
-    "traceId": "94e6ceec-c5b4-42d3-8937-c39a87ec2a92.1798801202070"
+    "traceId": "e586cba6-15fc-4b8a-89b0-90b3356bdad5.1798801501867"
   },
   "battery": {
     "code": 10000,
     "result": [
       {
-        "dataTime": "2027-01-01T10:56:39.000+00:00",
-        "plantLocalTime": "2027-01-01 11:56:39",
+        "dataTime": "2027-01-01T11:01:39.000+00:00",
+        "plantLocalTime": "2027-01-01 12:01:39",
         "deviceSn": "20H380E1110222",
         "registerNo": "SNRCB7UQBU",
         "deviceStatus": null,
-        "batterySOC": 19,
+        "batterySOC": 16,
         "batterySOH": 96,
-        "chargeDischargePower": -2285,
-        "batteryVoltage": 50.8,
-        "batteryCurrent": -44.9,
-        "batteryTemperature": 19,
+        "chargeDischargePower": -2787,
+        "batteryVoltage": 49.7,
+        "batteryCurrent": -56,
+        "batteryTemperature": 20,
         "batteryCycleTimes": 459,
-        "totalDeviceDischarge": 1776.2,
+        "totalDeviceDischarge": 1776.4,
         "totalDeviceCharge": 2024.5,
-        "batteryRemainings": 1
+        "batteryRemainings": 0.8
       }
     ],
-    "traceId": "fdef1f94-f6cd-4016-bed2-0d04e0d642e8.1798801202192"
+    "traceId": "421f4cb0-005f-48e9-b845-fe30d56f78f6.1798801502002"
   }
 }
